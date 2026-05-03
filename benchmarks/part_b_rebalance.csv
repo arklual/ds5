@@ -1,0 +1,4 @@
+strategy,totalKeys,migrated,migratedPct,timeMs,wallMs
+range,10000,10000,100.0,1651,2490
+hash_mod_n,10000,7931,79.31,1431,2269
+consistent_hashing,10000,1951,19.51,323,1095

@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: sharding
+
+  shell:
+    interactive:
+      enabled: true
+    history:
+      enabled: true
+      name: .shell_history

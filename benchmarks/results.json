@@ -1,0 +1,174 @@
+{
+  "part_a": [
+    {
+      "totalOps": 10000,
+      "errors": 0,
+      "durationMs": 11387,
+      "opsPerSec": 878.180617018916,
+      "avgMs": 18.020679192499948,
+      "p50Ms": 17.880542000000332,
+      "p95Ms": 22.21233399999889,
+      "p99Ms": 24.070999999999287,
+      "strategy": "range",
+      "putRatio": 0.8,
+      "label": "write_heavy"
+    },
+    {
+      "totalOps": 10000,
+      "errors": 0,
+      "durationMs": 12693,
+      "opsPerSec": 787.8114381328847,
+      "avgMs": 20.096849709100027,
+      "p50Ms": 20.264666999999292,
+      "p95Ms": 23.704417000001143,
+      "p99Ms": 25.117166000001134,
+      "strategy": "range",
+      "putRatio": 0.2,
+      "label": "read_heavy"
+    },
+    {
+      "totalOps": 10000,
+      "errors": 0,
+      "durationMs": 11700,
+      "opsPerSec": 854.6768863724639,
+      "avgMs": 18.529970990500008,
+      "p50Ms": 18.266957999998112,
+      "p95Ms": 22.753749999999684,
+      "p99Ms": 24.81008299999843,
+      "strategy": "hash_mod_n",
+      "putRatio": 0.8,
+      "label": "write_heavy"
+    },
+    {
+      "totalOps": 10000,
+      "errors": 0,
+      "durationMs": 12528,
+      "opsPerSec": 798.1636639473662,
+      "avgMs": 19.856939754900043,
+      "p50Ms": 20.037916000006817,
+      "p95Ms": 23.349250000009647,
+      "p99Ms": 24.71558399999907,
+      "strategy": "hash_mod_n",
+      "putRatio": 0.2,
+      "label": "read_heavy"
+    },
+    {
+      "totalOps": 10000,
+      "errors": 0,
+      "durationMs": 11385,
+      "opsPerSec": 878.3352042499631,
+      "avgMs": 18.02457409859993,
+      "p50Ms": 17.856499999993503,
+      "p95Ms": 22.21325000000718,
+      "p99Ms": 24.04237500000761,
+      "strategy": "consistent_hashing",
+      "putRatio": 0.8,
+      "label": "write_heavy"
+    },
+    {
+      "totalOps": 10000,
+      "errors": 0,
+      "durationMs": 12819,
+      "opsPerSec": 780.05913141262,
+      "avgMs": 20.31363992350005,
+      "p50Ms": 20.43654199999878,
+      "p95Ms": 24.05383400000005,
+      "p99Ms": 25.467000000006124,
+      "strategy": "consistent_hashing",
+      "putRatio": 0.2,
+      "label": "read_heavy"
+    }
+  ],
+  "part_b": [
+    {
+      "strategy": "range",
+      "totalKeys": 10000,
+      "migrated": 10000,
+      "migratedPct": 100.0,
+      "timeMs": 1651,
+      "wallMs": 2490
+    },
+    {
+      "strategy": "hash_mod_n",
+      "totalKeys": 10000,
+      "migrated": 7931,
+      "migratedPct": 79.31,
+      "timeMs": 1431,
+      "wallMs": 2269
+    },
+    {
+      "strategy": "consistent_hashing",
+      "totalKeys": 10000,
+      "migrated": 1951,
+      "migratedPct": 19.51,
+      "timeMs": 323,
+      "wallMs": 1095
+    }
+  ],
+  "part_c": [
+    {
+      "vnodes": 1,
+      "perNode": {
+        "A": 1285,
+        "B": 3382,
+        "C": 1787,
+        "D": 714,
+        "E": 2832
+      },
+      "totalKeys": 10000,
+      "aliveNodes": 5,
+      "mean": 2000.0,
+      "stddev": 981.0747,
+      "stddevOverMean": 0.4905,
+      "maxOverAvg": 1.691
+    },
+    {
+      "vnodes": 3,
+      "perNode": {
+        "A": 447,
+        "B": 1669,
+        "C": 2883,
+        "D": 788,
+        "E": 4213
+      },
+      "totalKeys": 10000,
+      "aliveNodes": 5,
+      "mean": 2000.0,
+      "stddev": 1390.4943,
+      "stddevOverMean": 0.6952,
+      "maxOverAvg": 2.1065
+    },
+    {
+      "vnodes": 50,
+      "perNode": {
+        "A": 2664,
+        "B": 2282,
+        "C": 1714,
+        "D": 1509,
+        "E": 1831
+      },
+      "totalKeys": 10000,
+      "aliveNodes": 5,
+      "mean": 2000.0,
+      "stddev": 417.5783,
+      "stddevOverMean": 0.2088,
+      "maxOverAvg": 1.332
+    },
+    {
+      "vnodes": 150,
+      "perNode": {
+        "A": 1915,
+        "B": 2172,
+        "C": 2112,
+        "D": 1850,
+        "E": 1951
+      },
+      "totalKeys": 10000,
+      "aliveNodes": 5,
+      "mean": 2000.0,
+      "stddev": 121.8639,
+      "stddevOverMean": 0.0609,
+      "maxOverAvg": 1.086
+    }
+  ]
+}
